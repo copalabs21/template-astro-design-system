@@ -20,3 +20,17 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## PostHog Configuration
+
+Identified profiles are off by default, but I like to start them as identified. So, when configuring PostHog, make sure this property is set to always:
+
+`person_profiles: 'always',`
+
+Example:
+```
+window.posthog.init(apiKey, {
+    api_host: apiHost,
+    person_profiles: 'always',
+});
+```
