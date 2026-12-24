@@ -15,12 +15,14 @@
     "@astrojs/markdown-satteri": "^0.4.1",
     "@astrojs/mdx": "^8.0.1",
     "@astrojs/sitemap": "^3.7.4",
-    "@playform/inline": "^0.1.0",
+    "@sparticuz/chromium": "^158.0.1",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.3.2",
+    "beasties": "^0.5.7",
     "globby": "^16.2.4",
     "html-minifier-terser": "^7.2.0",
     "motion": "^13.2.0",
+    "playwright-core": "^1.66.1",
     "tailwindcss": "^4.3.3"
   },
   "allowScripts": {

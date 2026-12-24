@@ -9,7 +9,7 @@
 ## Other relevant integrations
 - mdx
 - sitemap
-- Playform/Inline
+- Critical CSS (`integrations/critical-css.ts`)
 
 ## Quick Start
 
@@ -56,7 +56,7 @@ To achieve this, we're going to use:
 
 ## Remarkable plugins
 - notion-astro-loader - Notion loader for the Astro Content Layer
-- Playform Inline - inlines your app's critical CSS and lazy-loads the rest.
+- [Beasties](https://www.npmjs.com/package/beasties) + [Playwright](https://playwright.dev/) - used by `integrations/critical-css.ts` to inline the CSS of what is above the fold (on mobile and desktop) and lazy-load the rest. On Linux x64 (Cloudflare builds included) the browser comes from [@sparticuz/chromium](https://www.npmjs.com/package/@sparticuz/chromium). On other systems it uses the installed Chrome or Edge. Without a browser, the build still works and keeps the regular stylesheet.
 
 ## Pricing
 PostHog is free until 1 million events per month.
