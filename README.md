@@ -9,7 +9,7 @@
 ## Other relevant integrations
 - mdx
 - sitemap
-- Playform/Inline
+- Critical CSS (`integrations/critical-css.ts`)
 
 ## Quick Start
 
@@ -56,7 +56,7 @@ To achieve this, we're going to use:
 
 ## Remarkable plugins
 - notion-astro-loader - Notion loader for the Astro Content Layer
-- Playform Inline - inlines your app's critical CSS and lazy-loads the rest.
+- [Beasties](https://www.npmjs.com/package/beasties) - used by `integrations/critical-css.ts` to inline the CSS each page uses and lazy-load the rest. It doesn't measure the viewport: to inline only the top of a page, add `data-beasties-container` to the element that wraps it.
 
 ## Pricing
 PostHog is free until 1 million events per month.

@@ -7,7 +7,7 @@ import sitemap from '@astrojs/sitemap';
 
 import mdx from '@astrojs/mdx';
 
-import playformInline from '@playform/inline';
+import criticalCss from './integrations/critical-css';
 import minifyHtml from './integrations/html-minify';
 
 // https://astro.build/config
@@ -18,5 +18,5 @@ export default defineConfig({
     plugins: [tailwindcss()]
   },
 
-  integrations: [sitemap(), mdx(), playformInline(), minifyHtml()]
+  integrations: [sitemap(), mdx(), criticalCss(), minifyHtml()]
 });
